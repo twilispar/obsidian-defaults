@@ -1,0 +1,36 @@
+{
+  "livePreview": true,
+  "strictLineBreaks": true,
+  "showLineNumber": true,
+  "readableLineLength": false,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "2",
+    "downscalePercent": 78
+  },
+  "foldHeading": true,
+  "foldIndent": true,
+  "showIndentGuide": true,
+  "rightToLeft": false,
+  "smartIndentList": true,
+  "promptDelete": true,
+  "showInlineTitle": true,
+  "showUnsupportedFiles": true,
+  "vimMode": false,
+  "propertiesInDocument": "visible",
+  "spellcheck": true,
+  "autoPairBrackets": true,
+  "autoPairMarkdown": true,
+  "useTab": true,
+  "autoConvertHtml": true,
+  "useMarkdownLinks": false,
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "*.vtt",
+    "*.css",
+    "*.js"
+  ],
+  "newLinkFormat": "absolute"
+}

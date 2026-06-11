@@ -1,0 +1,5 @@
+/* Dont Highlight current line */
+.cm-active {
+  background: var(--background-primary); 
+}
+

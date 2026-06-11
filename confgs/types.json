@@ -1,0 +1,14 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "link": "multitext",
+    "todo": "multitext",
+    "files": "multitext",
+    "version": "text",
+    "sdf": "checkbox",
+    "home": "checkbox",
+    "priority": "number"
+  }
+}

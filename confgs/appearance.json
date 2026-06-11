@@ -1,0 +1,12 @@
+{
+  "cssTheme": "Minimal",
+  "baseFontSizeAction": true,
+  "theme": "obsidian",
+  "baseFontSize": 14,
+  "nativeMenus": false,
+  "monospaceFontFamily": "JetBrainsMono Nerd Font,JetBrainsMono Nerd Font Bold",
+  "textFontFamily": "IRANSansXFaNum Regular",
+  "showViewHeader": true,
+  "enabledCssSnippets": [],
+  "accentColor": "#0f7acc"
+}
